@@ -167,7 +167,7 @@ Pehen.sln
 
 ## Tutorials & Learning Resources
 
-This project was developed as part of my journey learning Vulkan, following the tutorial series by **Brendan Galea**.
+This project was developed as part of my journey learning Vulkan, following the tutorial series by **Andrew(GetIntoGameDev)**.
 
 His tutorials provided a foundation for understanding Vulkan's rendering concepts and implementation.
 
@@ -179,7 +179,7 @@ His tutorials provided a foundation for understanding Vulkan's rendering concept
 
 **Credits:**
 
-- Tutorial Creator: [Brendan Galea](https://www.youtube.com/@BrendanGalea)
+- Tutorial Creator: [Andrew](https://www.youtube.com/@GetIntoGameDev)
 - Resource: [Vulkan Tutorial Series](https://youtube.com/playlist?list=PLn3eTxaOtL2NH5nbPHMK7gE07SqhcAjmk)
 
 All credit for the original tutorial content belongs to its respective creator. This repository is an independent learning project and is not affiliated with or endorsed by the tutorial creator.
