@@ -52,7 +52,7 @@ This project is actively evolving as I explore more advanced rendering technique
 ## Demo
 
 <p align="center">
-  <video src="(https://github.com/user-attachments/assets/782c496b-d228-4591-ad80-949d602139f9)" width="100%" controls>
+  <video src="https://github.com/user-attachments/assets/782c496b-d228-4591-ad80-949d602139f9" width="100%" controls>
   </video>
 </p>
 
