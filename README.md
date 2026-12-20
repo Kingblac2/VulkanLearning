@@ -59,6 +59,7 @@ This project is actively evolving as I explore more advanced rendering technique
 <p align="center">
   <i>Vulkan renderer demonstrating 3D model and skybox rendering.</i>
 </p>
+
 ---
 
 ## Technical Details
